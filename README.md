@@ -9,8 +9,8 @@
 > **CME434 Final Project — Ankara Gölbaşı Arazi Değerleme DSS**
 > Karabük Üniversitesi · Bilgisayar Mühendisliği Bölümü · CME434 / CPE419
 > **Danışman:** Dr. Öğr. Üyesi Sohaib K. M. Abujayyab
-> **Öğrenciler:** _Ad SOYAD (No)_, _Ad SOYAD (No)_ ← `src/config.py → STUDENTS` içinde güncelleyin
-
+> **Öğrenciler:** İrem Sena Bayizit (2210213066)
+                  Zehra Gül Büyükarslan (2210213033)
 > ⚠️ **Yasal uyarı:** Bu uygulama yalnızca akademik karar destek amaçlıdır, resmi gayrimenkul
 > ekspertiz raporu yerine geçmez.
 
