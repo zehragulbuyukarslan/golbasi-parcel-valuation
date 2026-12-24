@@ -10,7 +10,7 @@
 > Karabük Üniversitesi · Bilgisayar Mühendisliği Bölümü · CME434 / CPE419
 > **Danışman:** Dr. Öğr. Üyesi Sohaib K. M. Abujayyab
 > **Öğrenciler:** İrem Sena Bayizit (2210213066)
-                  Zehra Gül Büyükarslan (2210213033)
+                  Zehra Gül Büyükarslan (2210213008)
 > ⚠️ **Yasal uyarı:** Bu uygulama yalnızca akademik karar destek amaçlıdır, resmi gayrimenkul
 > ekspertiz raporu yerine geçmez.
 
