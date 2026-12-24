@@ -1,0 +1,9 @@
+# Standalone çalışma: Streamlit kullanım istatistikleri dahil hiçbir harici servise veri gönderilmez.
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 50
+
+[theme]
+primaryColor = "#1f6f8b"

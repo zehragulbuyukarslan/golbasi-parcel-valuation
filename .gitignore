@@ -1,0 +1,46 @@
+# =====================================================================
+#  VERİ GİZLİLİĞİ — Ham ilan URL'leri, ilan numaraları ve kişisel veriler
+#  HİÇBİR ZAMAN depoya eklenmez.
+# =====================================================================
+data/raw/
+data/uploads/
+*_raw.csv
+*ilanlar*.csv
+!data/listing_template.csv
+*scrape*/
+*.xlsx
+
+# GEE / Google Cloud kimlik bilgileri ve ham indirmeler
+data/rasters/gee_raw/
+.config/
+credentials.json
+*service-account*.json
+*.key
+.env
+.env.*
+
+# Yerel model sürümleri (web arayüzünden yeniden eğitim — yüklenen veriye dayanır)
+models/versions/
+models/registry.json
+reports/oof_predictions_v*.csv
+
+# Streamlit gizli ayarları
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+
+# IDE / işletim sistemi / araçlar
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini

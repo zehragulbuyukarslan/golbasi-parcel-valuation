@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Bu yazılımı kullanırsanız lütfen aşağıdaki şekilde atıf yapın."
+title: "Ankara Gölbaşı GIS ve Makine Öğrenmesi Tabanlı Arazi Değerleme Karar Destek Sistemi"
+type: software
+version: 1.0.0
+date-released: 2026-11-30
+license: MIT
+# TODO: Zenodo DOI'yi güncelleyin.
+authors:
+  - family-names: "Bayizit"
+    given-names: "İrem Sena"
+    affiliation: "Karabük Üniversitesi, Bilgisayar Mühendisliği Bölümü"
+  - family-names: "Büyükarslan"
+    given-names: "Zehra Gül"
+    affiliation: "Karabük Üniversitesi, Bilgisayar Mühendisliği Bölümü"
+contributors:
+  - family-names: "Abujayyab"
+    given-names: "Sohaib K. M."
+    affiliation: "Karabük Üniversitesi (Danışman)"
+# doi: 10.5281/zenodo.XXXXXXX
+# repository-code: "https://github.com/<kullanici>/golbasi-parcel-valuation"
+keywords:
+  - GIS
+  - GeoAI
+  - land valuation
+  - spatial cross-validation
+  - SHAP
+  - Sentinel-2
+  - Ankara
+  - Gölbaşı

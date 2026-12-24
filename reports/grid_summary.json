@@ -1,0 +1,19 @@
+{
+  "profile": {
+    "imar_durumu": "Konut",
+    "kaks_emsal": 1.0,
+    "gabari": 9.5,
+    "alan_m2": 500.0,
+    "tapu_durumu": "Müstakil"
+  },
+  "model_version": "v001",
+  "model_name": "LightGBM",
+  "median_tl_m2": 5548.1591796875,
+  "resolution_m": 30.0,
+  "n_cells": 1101228,
+  "p05_tl_m2": 3956.10009765625,
+  "p95_tl_m2": 10825.3515625,
+  "min_tl_m2": 3271.35400390625,
+  "max_tl_m2": 20005.509765625,
+  "n_index_cells_1km": 1051
+}

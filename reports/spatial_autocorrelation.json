@@ -1,0 +1,33 @@
+{
+  "weights": "KNN (k=8), satır standartlaştırılmış",
+  "alpha": 0.05,
+  "unit_tl_m2": {
+    "I": 0.5332911449673216,
+    "expected_I": -0.0028735632183908046,
+    "z_norm": 21.766175299986923,
+    "p_norm": 4.854921451284717e-105,
+    "z_sim": 21.677735025873588,
+    "p_sim": 0.001,
+    "permutations": 999,
+    "n": 349,
+    "interpretation": "Pozitif mekansal otokorelasyon: benzer değerler mekânda kümeleniyor."
+  },
+  "log_unit_tl_m2": {
+    "I": 0.49257734341346254,
+    "expected_I": -0.0028735632183908046,
+    "z_norm": 20.113355320938197,
+    "p_norm": 5.637806310404951e-90,
+    "z_sim": 19.039796249456575,
+    "p_sim": 0.001,
+    "permutations": 999,
+    "n": 349,
+    "interpretation": "Pozitif mekansal otokorelasyon: benzer değerler mekânda kümeleniyor."
+  },
+  "lisa_counts": {
+    "Anlamsız": 193,
+    "HH — Sıcak nokta": 66,
+    "LL — Soğuk nokta": 62,
+    "LH — Düşük-Yüksek aykırı": 15,
+    "HL — Yüksek-Düşük aykırı": 13
+  }
+}

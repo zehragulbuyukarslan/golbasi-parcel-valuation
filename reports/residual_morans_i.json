@@ -1,0 +1,12 @@
+{
+  "model": "LightGBM",
+  "I": 0.3618541691003613,
+  "expected_I": -0.0028735632183908046,
+  "z_norm": 14.806509337923286,
+  "p_norm": 1.3296841478001458e-49,
+  "z_sim": 14.409827090409975,
+  "p_sim": 0.001,
+  "permutations": 999,
+  "n": 349,
+  "interpretation": "Pozitif mekansal otokorelasyon: benzer değerler mekânda kümeleniyor."
+}

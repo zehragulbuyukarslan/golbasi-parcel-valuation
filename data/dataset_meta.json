@@ -1,0 +1,17 @@
+{
+  "listing_source": "synthetic",
+  "raster_source": "synthetic",
+  "reference_source": "config_approx",
+  "seed": 42,
+  "cleaning": {
+    "n_input": 350,
+    "n_after_validity": 350,
+    "n_after_study_area": 350,
+    "n_after_dedup": 350,
+    "n_clean": 349
+  },
+  "n_points": 349,
+  "created_utc": "2026-11-30T15:23:20+00:00",
+  "crs": "EPSG:32636",
+  "n_model_features": 18
+}

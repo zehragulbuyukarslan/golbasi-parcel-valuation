@@ -1,0 +1,17 @@
+{
+  "title": "Ankara Gölbaşı GIS ve Makine Öğrenmesi Tabanlı Arazi Değerleme Karar Destek Sistemi (CME434 Final Project)",
+  "description": "Gölbaşı (Ankara) ilçesi için ilan özellikleri, Sentinel-2/SRTM uzaktan algılama göstergeleri ve GIS erişilebilirlik ölçütleriyle arazi birim değerini (TL/m²) tahmin eden; Moran's I / LISA ile mekansal otokorelasyonu test eden; Spatial Block CV ile doğrulanmış Random Forest, XGBoost ve LightGBM modelleri ve SHAP açıklanabilirliği içeren; 30 m değer haritası ve tamamen yerel çalışan Streamlit + Leaflet Web GIS karar destek sistemi sunan akademik proje. Demo veri seti sentetiktir.",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "language": "tur",
+  "creators": [
+    {"name": "Bayizit, İrem Sena", "affiliation": "Karabük Üniversitesi"},
+    {"name": "Büyükarslan, Zehra Gül", "affiliation": "Karabük Üniversitesi"}
+  ],
+  "contributors": [
+    {"name": "Abujayyab, Sohaib K. M.", "affiliation": "Karabük Üniversitesi", "type": "Supervisor"}
+  ],
+  "keywords": ["GIS", "GeoAI", "land valuation", "spatial block cross-validation", "SHAP",
+               "Sentinel-2", "Moran's I", "LISA", "Streamlit", "Ankara", "Gölbaşı"]
+}

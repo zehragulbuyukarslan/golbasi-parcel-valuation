@@ -1,0 +1,19 @@
+feature,label,mean_abs_shap
+kaks_emsal,KAKS / Emsal,0.8255598648125576
+imar_bag_bahce,İmar: Bağ/Bahçe,0.15647662992201608
+dist_to_hospital_m,Hastaneye uzaklık (m),0.08330848235289097
+dist_to_lake_m,Göl kıyısına uzaklık (m),0.07674435054789841
+dist_to_kizilay_m,Kızılay'a uzaklık (m),0.06972207987676146
+imar_konut,İmar: Konut,0.06357464951211704
+tapu_hisseli,Hisseli tapu (1/0),0.06265926844872949
+dist_to_golbasi_center_m,Gölbaşı merkezine uzaklık (m),0.04751041901710844
+elevation,Yükseklik (m),0.041971723849874076
+ndbi,NDBI (yapılaşma),0.0416161095974708
+gabari,Gabari (m),0.03849477751322152
+alan_m2,Parsel alanı (m²),0.03609823379251509
+dist_to_university_m,Üniversiteye uzaklık (m),0.034816415620527494
+dist_to_main_road_m,Ana yola uzaklık (m),0.023621824893423096
+mndwi,MNDWI (su),0.019076357860500173
+slope,Eğim (°),0.015913103554352184
+imar_ticari,İmar: Ticari,0.014899237790963011
+ndvi,NDVI (bitki örtüsü),0.01276340863064678

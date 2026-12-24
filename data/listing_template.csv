@@ -1,0 +1,3 @@
+ilan_no,ilan_tarihi,url,imar_durumu,alan_m2,fiyat_tl,kaks_emsal,gabari,tapu_durumu,latitude,longitude
+1234567890,2026-10-01,https://ornek-emlak-portali.example/ilan/1234567890,Konut,520,7800000,1.0,9.5,Müstakil,39.7985,32.821
+1234567891,2026-10-03,https://ornek-emlak-portali.example/ilan/1234567891,Bağ/Bahçe,3100,4350000,0.05,6.5,Hisseli,39.735,32.86

@@ -1,0 +1,117 @@
+{
+  "s2_rgb": {
+    "png": "s2_rgb.png",
+    "bounds": [
+      [
+        39.50789225258882,
+        32.63135521808349
+      ],
+      [
+        39.885959751169665,
+        33.047537276415085
+      ]
+    ]
+  },
+  "land_value": {
+    "png": "land_value.png",
+    "bounds": [
+      [
+        39.50789225258882,
+        32.63135521808349
+      ],
+      [
+        39.885959751169665,
+        33.04737348969398
+      ]
+    ],
+    "breaks": [
+      3271.0,
+      4200.0,
+      4500.0,
+      4900.0,
+      5200.0,
+      5500.0,
+      6000.0,
+      7100.0,
+      8400.0,
+      9900.0,
+      20006.0
+    ],
+    "colors": [
+      "#ffffcc",
+      "#ffefa5",
+      "#fedd7f",
+      "#febf5a",
+      "#fd9d43",
+      "#fd7134",
+      "#f43d25",
+      "#db141e",
+      "#b60026",
+      "#800026"
+    ],
+    "label": "Tahmini arazi birim değeri (TL/m²)",
+    "profile": {
+      "imar_durumu": "Konut",
+      "kaks_emsal": 1.0,
+      "gabari": 9.5,
+      "alan_m2": 500.0,
+      "tapu_durumu": "Müstakil"
+    },
+    "model_version": "v001",
+    "model_name": "LightGBM",
+    "median_tl_m2": 5548.1591796875,
+    "resolution_m": 30.0,
+    "n_cells": 1101228
+  },
+  "price_index": {
+    "png": "price_index.png",
+    "bounds": [
+      [
+        39.50789225258882,
+        32.63135521808349
+      ],
+      [
+        39.885959751169665,
+        33.04737348969398
+      ]
+    ],
+    "breaks": [
+      49,
+      50,
+      70,
+      85,
+      95,
+      105,
+      115,
+      130,
+      150,
+      200,
+      361.0
+    ],
+    "colors": [
+      "#313695",
+      "#4a7bb7",
+      "#80b7d6",
+      "#bde2ee",
+      "#eef8df",
+      "#feeea5",
+      "#fdbf71",
+      "#f67b4a",
+      "#da372a",
+      "#a50026"
+    ],
+    "label": "Fiyat indeksi (Gölbaşı medyanı = 100)",
+    "profile": {
+      "imar_durumu": "Konut",
+      "kaks_emsal": 1.0,
+      "gabari": 9.5,
+      "alan_m2": 500.0,
+      "tapu_durumu": "Müstakil"
+    },
+    "model_version": "v001",
+    "model_name": "LightGBM",
+    "median_tl_m2": 5548.1591796875,
+    "resolution_m": 30.0,
+    "n_cells": 1101228
+  }
+}
